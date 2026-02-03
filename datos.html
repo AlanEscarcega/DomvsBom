@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM vs BOM</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>DOM vs BOM en JavaScript</h1>
+
+    <p>
+        En esta actividad se presenta un cuadro comparativo entre el DOM y el BOM,
+        y tambien una lista de ciudades hecha con JavaScript.
+    </p>
+
+    <button id="btnMostrar">Mostrar Lista</button>
+
+    <section id="CuadroComparativo">
+        <h2>Cuadro comparativo DOM vs BOM</h2>
+
+        <table>
+            <tr>
+                <th>Concepto</th>
+                <th>DOM</th>
+                <th>BOM</th>
+            </tr>
+
+            <tr>
+                <td>Definición</td>
+                <td>
+                    El DOM (Document Object Model) es el conjunto de objetos del HTML
+                    de una pagina web. Gracias al DOM, JavaScript puede
+                    acceder, modificar, agregar o eliminar elementos dentro de la página.
+                </td>
+                <td>
+                    El BOM (Browser Object Model) es un conjunto de objetos que representan
+                    al navegador web y no a la pagina en si. Permite a JavaScript interactuar con funciones propias
+                    del navegador y no directamente con el contenido HTML.
+                </td>
+            </tr>
+
+            <tr>
+                <td>Que controla cada uno</td>
+                <td>
+                    Controla todo lo que ocurre dentro de la pagina web, como textos,
+                    botones, imagenes, formularios, tablas y listas visibles para el usuario.
+                </td>
+                <td>
+                    Controla el comportamiento del navegador como la ventana, la direccion
+                    web (URL), el historial de paginas y los mensajes emergentes.
+                </td>
+            </tr>
+
+            <tr>
+                <td>Objetos principales</td>
+                <td>
+                    document es el objeto principal, ademas de metodos como getElementById,
+                    querySelector y createElement, que permiten manipular elementos HTML.
+                </td>
+                <td>
+                    window es el objeto principal, junto con otros como location, history
+                    y navigator, que permiten acceder a funciones del navegador.
+                </td>
+            </tr>
+
+            <tr>
+                <td>Ejemplos de uso</td>
+                <td>
+                    -Mostrar dinamicamente una lista de ciudades en la pagina.<br>
+                    -Cambiar el texto, color o estilo de un elemento al presionar un boton.
+                </td>
+                <td>
+                    -Mostrar una alerta para informar algo al usuario.<br>
+                    -Redirigir al usuario a otra página web automaticamente.
+                </td>
+            </tr>
+
+            <tr>
+                <td>Diferencias clave</td>
+                <td>
+                    El DOM se enfoca en el contenido de la página y permite modificar su
+                    estructura y apariencia en tiempo real.
+                </td>
+                <td>
+                    El BOM se enfoca en el navegador y sus funciones, sin modificar
+                    directamente el contenido HTML de la página.
+                </td>
+            </tr>
+
+            <tr>
+                <td>Relacion con el usuario</td>
+                <td>
+                    El usuario ve directamente los cambios realizados mediante el DOM,
+                    como textos nuevos, listas o botones actualizados.
+                </td>
+                <td>
+                    El usuario nota los efectos del BOM en acciones del navegador, como
+                    alertas, cambios de pagina o navegación hacia atras.
+                </td>
+            </tr>
+
+            <tr>
+                <td>Dependencia del navegador</td>
+                <td>
+                    Funciona de manera similar en todos los navegadores modernos porque
+                    esta basado en estandares del HTML.
+                </td>
+                <td>
+                    Puede variar ligeramente segun el navegador, ya que depende de las
+                    funciones que cada uno implemente.
+                </td>
+            </tr>
+
+            <tr>
+                <td>Codigo de ejemplo</td>
+                <td>
+                    document.createElement("li")
+                </td>
+                <td>
+                    alert("Hola")
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="ciudades">
+        <h2>Lista de ciudades</h2>
+        <ul id="listaCiudades"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
